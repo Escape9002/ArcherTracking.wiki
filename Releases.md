@@ -1,5 +1,6 @@
-Here you can find Info about the last releases of the BLETest-App and what they could do
-!
+Here you can find Info about the last releases of the BLETest-App and what they could do! <br/>
+**Be carefull, releases under komV4 are not working with the recent librarie of the MPU9250!**
+
 ## komV1
 ### Arduino
 
