@@ -66,3 +66,18 @@ The Velocity from the MPU9250 is converted into a String and send via BLE to the
 **Own Outputs:** 
 1. Analyse Chart: After each shot the older graphs are put into one Graph (mulitple Lines, one coordinate system)
 2. Read Data: Data is read from storage
+
+## komV5 (not released)
+### Arduino
+
+The MPU9250 is read and debugged. BLE-Code is written and offers 2 characteristics. `Wire.h` is configured to support the 400kHz of the MPU9250, the possibilities of a low pass filter are to be looked at.
+
+* Sending: BLE [2 Characteristics (Accel and Gyro)]
+* Accels: Gyroskope, Accelration [x,y,z]
+* Type --> [String](https://www.arduino.cc/reference/de/language/variables/data-types/stringobject/): accl: `xA,yA,zA`  gyro: `xG,yG,zG`
+ 
+
+**ANDROID**
+* BLE-Connectivity (Scan, Connect, Disconnect, Receive Data)
+* **Receiving: ** String
+* **Output:** Text, Graph, Animation, Analyse Chart, Debugging, Read Data
