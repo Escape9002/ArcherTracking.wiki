@@ -49,7 +49,7 @@ The Acceleration is converted into a String and send via BLE to the phone. The D
 2. Read Data: Data is read from storage
  
 
-## komV4 (not released)
+## komV4
 ### Arduino
 
 The Velocity from the MPU9250 is converted into a String and send via BLE to the phone. Data is written as a CSV.
